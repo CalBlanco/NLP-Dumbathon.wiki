@@ -9,7 +9,9 @@ A text transformation and redaction application with NLP-powered keyphrase extra
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/a2df6471-5e51-434b-8781-f2a9748f9940" />
 
 ## Apocalyptic Calculator / 67 Human Verification / Bad Guesser: 2nd Place 🥈
- > Coming Soon
+[Apocalyptic Calculator Repo](https://github.com/Dumbathon-2025/Expensive_Calculator) | [Bad Guesser](https://github.com/Dumbathon-2025/the_best_guesser) 
+
+Waiting for this team to submit more info about the project but check out their repos!
 
 ## Emotionally Stable Bad Calculator: 3rd Place 🥉
 > Coming Soon
