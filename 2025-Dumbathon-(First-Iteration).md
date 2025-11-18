@@ -18,6 +18,12 @@ A text transformation and redaction application with NLP-powered keyphrase extra
 > Coming Soon
 
 ## Brainrot Chatbot: One of my personal favorites 👀
-> Coming Soon
+[Repo](https://github.com/Dumb-team-Dumbathon/current-build) | [Demo](https://drive.google.com/file/d/1nDsUMpy39ZZ10GNw3nSqksPhJbcH0o8l/view)
+
+A chatbot that roasts you with maximum brainrot energy and replies with GIFs of sigma males, skibidi toilet, gigachads, and other peak internet culture moments.
+
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/3d7e01d1-f118-4ec3-88b5-ffd8402573e2" />
+
+
 
 
