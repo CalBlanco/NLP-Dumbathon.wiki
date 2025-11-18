@@ -2,9 +2,7 @@
 
 ## New Sense: First Place
 
-[Repo](https://github.com/devinshende/NewSense)
-
-[Demo](https://drive.google.com/file/d/1pG1ZL3WXwyeOvG0Jm_PeJnffu3OWyVPJ/view)
+[Repo](https://github.com/devinshende/NewSense) | [Demo](https://drive.google.com/file/d/1pG1ZL3WXwyeOvG0Jm_PeJnffu3OWyVPJ/view)
 
 A text transformation and redaction application with NLP-powered keyphrase extraction that makes focused reading impossible.
 
