@@ -6,6 +6,7 @@
 
 A text transformation and redaction application with NLP-powered keyphrase extraction that makes focused reading impossible.
 
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/a2df6471-5e51-434b-8781-f2a9748f9940" />
 
 ## Apocalyptic Calculator / 67 Human Verification / Bad Guesser: 2nd Place
  > Coming Soon
