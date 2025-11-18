@@ -14,6 +14,8 @@ A text transformation and redaction application with NLP-powered keyphrase extra
 Waiting for this team to submit more info about the project but check out their repos!
 
 ## Emotionally Stable Bad Translator: 3rd Place 🥉
+[Repo](https://github.com/Carson1829/dumbathon/tree/akash_branch)
+
 > Coming Soon
 
 ## VS HELL: Honorable Mention 🏅
