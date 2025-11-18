@@ -1,7 +1,5 @@
 # NLP + HCI Hackathon (Dumbathon)
 
-<img src="assets/slop_poster.png" alt="slop poster" width="300" height="500"/>
-> Image was made pre HCI addition sorry fam
 
 Dumbathon? Yes, Dumbathon.
 
@@ -24,31 +22,25 @@ The main focus of this event is to build a stronger community in the NLP cohorts
 
 The prizes are the friends you will make along the way. Maybe even some extra NLP merch we have laying around in an office somewhere ;).
 
-**A Super Awesome Secret Prize** made by one of NLP's brightest stars (Karthik) will be given to the first place winners.
-
-I don't want to give away what it is, but imagine what the best prize for a dumbathon could be, and then multiply that by 100.
+### 2025 Prizes:
+1. Hand Drawn Labubus
+2. A paper plate (signed by Cal)
+3. A UCSC Pen stolen from the front desk
 
 ## Judging
 
-It is with immense pride I am happy to announce that the man himself **Jeffery Flanigan** will be one of our judges. A no brainer for NLP representation.
-We will also be inviting faculty from the SVC outside of the NLP program to partake in judging. The amazing men and women of the front desk, and mantainence staff.
-
-Judging is still being sorted out but for sure Jeff will be one.
+### 2025 Judging Panel
+1. Jeff Flanigan
+2. Kristina Alvarez
+3. Carmen de Almeida
+4. Sabina Hernandez
 
 ### Judging Criteria
 
-- Laughs
-- Uselessness
-- Something mind bendingly stupid
-- Vibes for sure
-
-## Logitstics
-
-### Dates
-
-The hackathon will take place between **11/12/2025** to **11/14/2025**.
-
-The first two days will be a little more loosey goosey, allowing for some asynchronous work. With the final day being the big event in person on campus.
+- Overall Dumbness
+- Bad User Experience
+- Waste of Time (Effort)
+- Personal Judge Enjoyment (X-Factor)
 
 ### Teams
 
