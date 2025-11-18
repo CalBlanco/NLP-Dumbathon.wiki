@@ -13,7 +13,7 @@ A text transformation and redaction application with NLP-powered keyphrase extra
 
 Waiting for this team to submit more info about the project but check out their repos!
 
-## Emotionally Stable Bad Calculator: 3rd Place 🥉
+## Emotionally Stable Bad Translator: 3rd Place 🥉
 > Coming Soon
 
 ## VS HELL: Honorable Mention 🏅
